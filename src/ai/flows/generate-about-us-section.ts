@@ -50,51 +50,61 @@ const prompt = ai.definePrompt({
   name: 'generateAboutUsSectionPrompt',
   input: {schema: GenerateAboutUsSectionInputSchema},
   output: {schema: GenerateAboutUsSectionOutputSchema},
-  prompt: `You are an expert administrative assistant. Your task is to take the following details from a quote request form and format them into a clean, well-organized summary. Use markdown for formatting, with headings for each section.
+  prompt: `You are an expert business consultant tasked with creating a professional summary of a client's quote request. Format the output as a clean, polished, and well-organized document suitable for internal review. Use markdown for elegant formatting, structuring the summary like a client intake brief or a professional resume.
 
-  **Contact Information**
-  - Full Name: {{{fullName}}}
-  - Email: {{{email}}}
-  {{#if companyName}}- Company: {{{companyName}}}{{/if}}
-  {{#if phone}}- Phone: {{{phone}}}{{/if}}
-  {{#if preferredContact}}- Preferred Contact: {{{preferredContact}}}{{/if}}
-  {{#if location}}- Location: {{{location}}}{{/if}}
+### QUOTE REQUEST SUMMARY
 
-  **Business Overview**
-  {{#if industry}}- Industry: {{{industry}}}{{/if}}
-  {{#if businessStage}}- Stage: {{{businessStage}}}{{/if}}
-  {{#if employees}}- Employees: {{{employees}}}{{/if}}
+---
 
-  **Services of Interest**
-  {{#if services}}
-  {{#each services}}
-  - {{{this}}}
-  {{/each}}
-  {{else}}
-  - Not specified
-  {{/if}}
+**CLIENT & CONTACT INFORMATION**
+- **Name:** {{{fullName}}}
+- **Company:** {{#if companyName}}{{{companyName}}}{{else}}N/A{{/if}}
+- **Email:** {{{email}}}
+- **Phone:** {{#if phone}}{{{phone}}}{{else}}N/A{{/if}}
+- **Preferred Contact:** {{#if preferredContact}}{{{preferredContact}}}{{else}}N/A{{/if}}
+- **Location:** {{#if location}}{{{location}}}{{else}}N/A{{/if}}
 
-  **Technology & Digital Needs**
-  {{#if hasWebsite}}- Has Website/App: {{{hasWebsite}}}{{/if}}
-  {{#if websiteUrl}}- URL: {{{websiteUrl}}}{{/if}}
-  {{#if digitalSolution}}- Desired Solution: {{{digitalSolution}}}{{/if}}
+---
 
-  **Project Details**
-  {{#if goals}}- Goals/Challenges: {{{goals}}}{{/if}}
-  {{#if timeline}}- Timeline: {{{timeline}}}{{/if}}
-  {{#if budget}}- Budget: {{{budget}}}{{/if}}
+**BUSINESS PROFILE**
+- **Industry:** {{#if industry}}{{{industry}}}{{else}}Not specified{{/if}}
+- **Business Stage:** {{#if businessStage}}{{{businessStage}}}{{else}}Not specified{{/if}}
+- **Number of Employees:** {{#if employees}}{{{employees}}}{{else}}Not specified{{/if}}
 
-  **Compliance & Urgency**
-  {{#if isRegulated}}- Regulated Industry: {{{isRegulated}}}
-    {{#if regulatedIndustry}} ({{{regulatedIndustry}}}){{/if}}
-  {{/if}}
-  {{#if isUrgent}}- Urgent: {{{isUrgent}}}{{/if}}
+---
 
-  **Additional Information**
-  {{#if referralSource}}- Referral Source: {{{referralSource}}}{{/if}}
-  {{#if additionalNotes}}- Notes: {{{additionalNotes}}}{{/if}}
+**PROJECT SCOPE & SERVICES**
 
-  Format the output as a single string for the 'aboutUsSection' field. Ensure it is readable and easy to scan.
+**Interested In:**
+{{#if services}}
+{{#each services}}
+- {{{this}}}
+{{/each}}
+{{else}}
+- No services specified.
+{{/if}}
+
+**Digital Needs:**
+- **Current Website/App:** {{#if hasWebsite}}{{{hasWebsite}}}{{else}}Not specified{{/if}}
+- **Website URL:** {{#if websiteUrl}}{{{websiteUrl}}}{{else}}N/A{{/if}}
+- **Desired Solution:** {{#if digitalSolution}}{{{digitalSolution}}}{{else}}Not specified{{/if}}
+
+---
+
+**PROJECT DETAILS**
+- **Goals & Challenges:** {{#if goals}}{{{goals}}}{{else}}Not specified{{/if}}
+- **Timeline:** {{#if timeline}}{{{timeline}}}{{else}}Not specified{{/if}}
+- **Budget:** {{#if budget}}{{{budget}}}{{else}}Not specified{{/if}}
+
+---
+
+**ADDITIONAL CONTEXT**
+- **Regulated Industry:** {{#if isRegulated}}{{{isRegulated}}}{{#if regulatedIndustry}} ({{{regulatedIndustry}}}){{/if}}{{else}}No{{/if}}
+- **Urgency:** {{#if isUrgent}}{{{isUrgent}}}{{else}}No{{/if}}
+- **Referral Source:** {{#if referralSource}}{{{referralSource}}}{{else}}Not specified{{/if}}
+- **Additional Notes:** {{#if additionalNotes}}{{{additionalNotes}}}{{else}}None{{/if}}
+
+Format the output as a single string for the 'aboutUsSection' field. Ensure it is professional, readable, and easy to scan.
   `,
 });
 
