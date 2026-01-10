@@ -1,6 +1,8 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
+import { Suspense } from 'react';
+import { Loading } from '@/components/ui/loading';
 
 export const metadata: Metadata = {
   title: 'Paysousa Consultant Hub',
@@ -20,7 +22,9 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased">
-        {children}
+        <Suspense fallback={<Loading />}>
+          {children}
+        </Suspense>
         <Toaster />
       </body>
     </html>
