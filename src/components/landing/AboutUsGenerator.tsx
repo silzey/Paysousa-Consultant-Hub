@@ -45,7 +45,7 @@ export function AboutUsGenerator() {
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">Craft Your "About Us" Story</h2>
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Use our AI-powered tool to generate a compelling narrative for your brand, blending strategic insight with your unique story.
+            Use our AI-powered tool to generate a quote for you. Just fill out the info correctly, scroll down, push submit, and a compelling quote request for your brand will be submitted.
           </p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
