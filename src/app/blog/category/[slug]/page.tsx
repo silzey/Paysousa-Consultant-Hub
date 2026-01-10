@@ -10,13 +10,6 @@ import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
 import { Button } from '@/components/ui/button';
 
-export function generateStaticParams() {
-  const categories = [...new Set(blogPosts.map(post => post.categorySlug))];
-  return categories.map((slug) => ({
-    slug,
-  }));
-}
-
 export default function CategoryPage({ params }: { params: { slug: string } }) {
   const { slug } = params;
   const postsForCategory = blogPosts.filter((post) => post.categorySlug === slug);
