@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { useEffect } from 'react';
 import { handleGenerateAboutUs, type FormState } from '@/app/actions';
 import { Button } from '@/components/ui/button';
@@ -25,7 +26,7 @@ function SubmitButton() {
 }
 
 export function AboutUsGenerator() {
-  const [state, formAction] = useFormState(handleGenerateAboutUs, initialState);
+  const [state, formAction] = useActionState(handleGenerateAboutUs, initialState);
   const { toast } = useToast();
 
   useEffect(() => {

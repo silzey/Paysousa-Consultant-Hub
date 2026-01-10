@@ -18,6 +18,15 @@ import {
   Target,
   FileSearch,
   LayoutGrid,
+  Search,
+  Gavel,
+  Database,
+  Scaling,
+  Newspaper,
+  BookUser,
+  Activity,
+  Presentation,
+  SearchCode,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -181,18 +190,23 @@ export const marketingServices = {
     services: [
         {
             icon: Megaphone,
-            title: "Advertising & SEO",
-            description: "Providing essential advertising, SEO strategies, and social media management to enhance online visibility and drive engagement."
+            title: "Advertising Campaigns",
+            description: "End-to-end management of paid advertising campaigns across social, search, and display networks to drive targeted traffic."
         },
         {
-            icon: BarChart3,
-            title: "Performance Analytics",
-            description: "Managing and tracking social media performance using tools like Sprout Social and GA4. We monitor KPIs and prepare monthly reports with actionable insights."
+            icon: Search,
+            title: "SEO Execution",
+            description: "Implementing on-page, off-page, and technical SEO strategies to improve organic search rankings and visibility."
         },
         {
-            icon: Type,
-            title: "Content & Documentation",
-            description: "Paralegal services to support campaigns, including documentation preparation, regulatory filings, and compliance reviews for marketing materials."
+            icon: Newspaper,
+            title: "Social Media Management",
+            description: "Content creation, scheduling, and community management for major social media platforms like Sprout Social."
+        },
+        {
+            icon: BookUser,
+            title: "Content Marketing",
+            description: "Paralegal-supported content creation, including blogs, whitepapers, and case studies, ensuring compliance and accuracy."
         }
     ]
 }
@@ -206,22 +220,45 @@ export const marketingAndAnalysis = {
         description: "In-depth market research, competitive analysis, and trend forecasting to identify opportunities and inform strategy.",
       },
       {
+        icon: Scaling,
+        title: "Business Forecasting",
+        description: "Utilizing data models to project future sales, revenue, and market trends, enabling proactive business planning.",
+      },
+      {
         icon: Target,
         title: "Audience Segmentation",
         description: "Defining and understanding your target audience through demographic, psychographic, and behavioral analysis.",
       },
       {
-        icon: FileSearch,
-        title: "SEO & Content Strategy",
-        description: "Developing a content marketing and SEO strategy that drives organic traffic and establishes thought leadership.",
-      },
-      {
-        icon: LayoutGrid,
-        title: "Campaign Planning",
-        description: "Designing integrated marketing campaigns across multiple channels to achieve specific business goals.",
+        icon: Activity,
+        title: "Performance Analytics",
+        description: "Managing and tracking campaign performance using tools like GA4. We monitor KPIs and prepare monthly reports."
       },
     ],
   };
+
+export const legalResearchServices = [
+    {
+        icon: Gavel,
+        title: "Case Law Research",
+        description: "In-depth research of legal precedents and case law to support litigation, appeals, and strategic legal arguments."
+    },
+    {
+        icon: Database,
+        title: "Oppositional Research",
+        description: "Ethical and thorough investigation into opposing parties, including their litigation history and business practices."
+    },
+    {
+        icon: SearchCode,
+        title: "Statutory & Regulatory Research",
+        description: "Comprehensive analysis of statutes, regulations, and administrative codes at federal, state, and local levels."
+    },
+    {
+        icon: Presentation,
+        title: "Legal Investigations",
+        description: "Conducting factual investigations, witness interviews, and evidence gathering for civil and corporate cases."
+    }
+];
 
 export const pricingTiers = [
     { service: 'Location & Build-Out Consulting', price: 'Starts at $5,000' },
