@@ -1,14 +1,11 @@
 
 import Link from 'next/link';
 import { blogPosts } from '@/lib/blog-data';
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Badge } from '@/components/ui/badge';
 import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
 import { Button } from '@/components/ui/button';
 import { Hero } from '@/components/landing/Hero';
+import { BlogCarousel } from '@/components/landing/BlogCarousel';
 
 export default function BlogPage() {
   const postsByDate = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
@@ -40,36 +37,7 @@ export default function BlogPage() {
                 ))}
                 </div>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {postsByDate.map((post) => {
-                const image = PlaceHolderImages.find((img) => img.id === post.imageId);
-                return (
-                    <Link key={post.slug} href={`/blog/${post.slug}`} className="block">
-                    <Card className="h-full hover:shadow-lg transition-shadow duration-300">
-                        <CardHeader>
-                        {image && (
-                            <div className="aspect-video relative w-full mb-4">
-                                <Image
-                                src={image.imageUrl}
-                                alt={post.title}
-                                fill
-                                className="object-cover rounded-t-lg"
-                                data-ai-hint={image.imageHint}
-                                />
-                            </div>
-                        )}
-                        <Badge variant="secondary" className="mb-2 w-fit">{post.category}</Badge>
-                        <CardTitle className="font-headline text-xl">{post.title}</CardTitle>
-                        <CardDescription>{new Date(post.date).toLocaleDateString()}</CardDescription>
-                        </CardHeader>
-                        <CardContent>
-                        <p className="text-muted-foreground line-clamp-3">{post.summary}</p>
-                        </CardContent>
-                    </Card>
-                    </Link>
-                );
-                })}
-            </div>
+            <BlogCarousel posts={postsByDate} />
             </div>
         </div>
       </main>
