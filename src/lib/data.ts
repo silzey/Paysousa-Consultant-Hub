@@ -27,6 +27,8 @@ import {
   Activity,
   Presentation,
   SearchCode,
+  DollarSign,
+  DraftingCompass,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -185,79 +187,96 @@ export const paralegalServices = [
   },
 ];
 
-export const marketingServices = {
-    title: "Marketing & Analytics",
-    services: [
-        {
-            icon: Megaphone,
-            title: "Advertising Campaigns",
-            description: "End-to-end management of paid advertising campaigns across social, search, and display networks to drive targeted traffic."
-        },
-        {
-            icon: Search,
-            title: "SEO Execution",
-            description: "Implementing on-page, off-page, and technical SEO strategies to improve organic search rankings and visibility."
-        },
-        {
-            icon: Newspaper,
-            title: "Social Media Management",
-            description: "Content creation, scheduling, and community management for major social media platforms like Sprout Social."
-        },
-        {
-            icon: BookUser,
-            title: "Content Marketing",
-            description: "Paralegal-supported content creation, including blogs, whitepapers, and case studies, ensuring compliance and accuracy."
-        }
-    ]
-}
+export const marketingServices = [
+    {
+        icon: Megaphone,
+        title: "Advertising Campaigns",
+        description: "End-to-end management of paid advertising campaigns to drive targeted traffic and conversions."
+    },
+    {
+        icon: Search,
+        title: "SEO Strategy & Execution",
+        description: "Implementing on-page, off-page, and technical SEO to improve organic search rankings and visibility."
+    },
+    {
+        icon: Newspaper,
+        title: "Social Media Management",
+        description: "Content creation, scheduling, and community management for platforms like Sprout Social."
+    },
+    {
+        icon: BookUser,
+        title: "Content Marketing",
+        description: "Paralegal-supported content creation (blogs, whitepapers) ensuring compliance and accuracy."
+    }
+]
 
-export const marketingAndAnalysis = {
-    title: "Marketing & Analysis",
-    services: [
+export const marketingAndAnalysis = [
       {
         icon: LineChart,
         title: "Market Analysis",
-        description: "In-depth market research, competitive analysis, and trend forecasting to identify opportunities and inform strategy.",
+        description: "In-depth market research, competitive analysis, and trend forecasting to inform strategy.",
       },
       {
         icon: Scaling,
         title: "Business Forecasting",
-        description: "Utilizing data models to project future sales, revenue, and market trends, enabling proactive business planning.",
+        description: "Utilizing data models to project future sales, revenue, and market trends for proactive planning.",
       },
       {
         icon: Target,
         title: "Audience Segmentation",
-        description: "Defining and understanding your target audience through demographic, psychographic, and behavioral analysis.",
+        description: "Defining your target audience through demographic, psychographic, and behavioral analysis.",
       },
       {
         icon: Activity,
         title: "Performance Analytics",
-        description: "Managing and tracking campaign performance using tools like GA4. We monitor KPIs and prepare monthly reports."
+        description: "Tracking campaign performance with tools like GA4, monitoring KPIs, and preparing monthly reports."
       },
-    ],
-  };
+    ];
 
 export const legalResearchServices = [
     {
         icon: Gavel,
         title: "Case Law Research",
-        description: "In-depth research of legal precedents and case law to support litigation, appeals, and strategic legal arguments."
+        description: "In-depth research of legal precedents and case law to support litigation and strategic legal arguments."
     },
     {
         icon: Database,
         title: "Oppositional Research",
-        description: "Ethical and thorough investigation into opposing parties, including their litigation history and business practices."
+        description: "Ethical and thorough investigation into opposing parties, including litigation history and business practices."
     },
     {
         icon: SearchCode,
         title: "Statutory & Regulatory Research",
-        description: "Comprehensive analysis of statutes, regulations, and administrative codes at federal, state, and local levels."
+        description: "Comprehensive analysis of statutes, regulations, and administrative codes at all levels of government."
     },
     {
         icon: Presentation,
         title: "Legal Investigations",
         description: "Conducting factual investigations, witness interviews, and evidence gathering for civil and corporate cases."
     }
+];
+
+export const businessAndLegalConsulting = [
+  {
+      icon: DraftingCompass,
+      title: "Business Planning",
+      description: "Developing comprehensive business plans that integrate market analysis, financial projections, and operational strategy."
+  },
+  {
+      icon: Landmark,
+      title: "Legal Compliance Strategy",
+      description: "Advising on regulatory compliance, risk management, and corporate governance to ensure legal soundness."
+  },
+  {
+      icon: DollarSign,
+      title: "Financial Modeling",
+      description: "Creating detailed financial models for fundraising, budgeting, and strategic planning initiatives."
+  },
+  {
+      icon: ShieldCheck,
+      title: "Risk Assessment",
+      description: "Identifying and mitigating legal and operational risks to protect your business's assets and reputation."
+  }
 ];
 
 export const pricingTiers = [

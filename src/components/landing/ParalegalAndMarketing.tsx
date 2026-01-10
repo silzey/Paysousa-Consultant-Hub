@@ -1,6 +1,6 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { paralegalServices, marketingServices, marketingAndAnalysis, legalResearchServices } from "@/lib/data";
+import { paralegalServices, marketingServices, marketingAndAnalysis, legalResearchServices, businessAndLegalConsulting } from "@/lib/data";
 
 export function ParalegalAndMarketing() {
   return (
@@ -16,11 +16,12 @@ export function ParalegalAndMarketing() {
         </div>
         
         <Tabs defaultValue="paralegal" className="w-full max-w-6xl mx-auto">
-          <TabsList className="grid w-full grid-cols-4">
-            <TabsTrigger value="paralegal">Paralegal Services</TabsTrigger>
-            <TabsTrigger value="marketing">Marketing Execution</TabsTrigger>
-            <TabsTrigger value="analysis">Marketing & Analysis</TabsTrigger>
+          <TabsList className="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
+            <TabsTrigger value="paralegal">Paralegal</TabsTrigger>
+            <TabsTrigger value="marketing">Marketing</TabsTrigger>
+            <TabsTrigger value="analysis">Analysis</TabsTrigger>
             <TabsTrigger value="legal-research">Legal Research</TabsTrigger>
+            <TabsTrigger value="consulting">Consulting</TabsTrigger>
           </TabsList>
           <TabsContent value="paralegal">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
@@ -42,7 +43,7 @@ export function ParalegalAndMarketing() {
           </TabsContent>
           <TabsContent value="marketing">
              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
-              {marketingServices.services.map((service, index) => (
+              {marketingServices.map((service, index) => (
                 <Card key={index} className="flex flex-col">
                   <CardHeader className="flex flex-row items-center gap-4">
                      <div className="bg-primary/10 p-3 rounded-full">
@@ -60,7 +61,7 @@ export function ParalegalAndMarketing() {
           </TabsContent>
           <TabsContent value="analysis">
              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
-              {marketingAndAnalysis.services.map((service, index) => (
+              {marketingAndAnalysis.map((service, index) => (
                 <Card key={index} className="flex flex-col">
                   <CardHeader className="flex flex-row items-center gap-4">
                      <div className="bg-primary/10 p-3 rounded-full">
@@ -93,6 +94,24 @@ export function ParalegalAndMarketing() {
               ))}
             </div>
             <p className="text-center text-sm text-muted-foreground mt-6">Comprehensive research and investigative services to support your legal and business strategy.</p>
+          </TabsContent>
+          <TabsContent value="consulting">
+             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+              {businessAndLegalConsulting.map((service, index) => (
+                <Card key={index} className="flex flex-col">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                     <div className="bg-primary/10 p-3 rounded-full">
+                        <service.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline text-lg">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">{service.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <p className="text-center text-sm text-muted-foreground mt-6">Strategic advice at the intersection of business operations and legal compliance.</p>
           </TabsContent>
         </Tabs>
       </div>
