@@ -30,6 +30,7 @@ import {
 export const navLinks = [
   { name: 'Services', href: '#services' },
   { name: 'Process', href: '#process' },
+  { name: 'Blog', href: '/blog' },
   { name: 'About', href: '#about' },
   { name: 'Pricing', href: '#pricing' },
 ];
