@@ -2,6 +2,8 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { MountainIcon } from '@/components/icons';
 import { navLinks } from '@/lib/data';
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Menu } from 'lucide-react';
 
 export function Header() {
   return (
@@ -23,9 +25,37 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-4 ml-auto">
-            <Button asChild>
+            <Button asChild className="hidden md:inline-flex">
               <Link href="#contact">Get a Quote</Link>
             </Button>
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="icon" className="md:hidden">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Toggle navigation menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left">
+                <div className="grid gap-4 py-6">
+                   <Link href="/" className="flex items-center space-x-2">
+                    <MountainIcon className="h-6 w-6" />
+                    <span className="font-bold">Paysousa</span>
+                  </Link>
+                  {navLinks.map((link) => (
+                    <Link
+                      key={link.name}
+                      href={link.href}
+                      className="flex w-full items-center py-2 text-lg font-semibold"
+                    >
+                      {link.name}
+                    </Link>
+                  ))}
+                   <Button asChild>
+                      <Link href="#contact">Get a Quote</Link>
+                    </Button>
+                </div>
+              </SheetContent>
+            </Sheet>
         </div>
       </div>
     </header>
