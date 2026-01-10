@@ -54,6 +54,66 @@ export const heroSlides = [
     description: "From business setup to marketing compliance, we provide the framework for you to operate with confidence.",
     imageHint: "team working"
   },
+  {
+    id: "hero-4",
+    headline: "Code the Future of Your Business",
+    description: "Leverage our expertise in custom software and app development to build the tools you need to succeed.",
+    imageHint: "code screen"
+  },
+  {
+    id: "hero-5",
+    headline: "Innovative Workplaces, Optimized Operations",
+    description: "We design and implement modern office solutions that foster collaboration and boost productivity.",
+    imageHint: "tech office"
+  },
+  {
+    id: "hero-6",
+    headline: "Chart Your Course to Success",
+    description: "Our business intelligence solutions turn complex data into clear, actionable insights for growth.",
+    imageHint: "business chart"
+  },
+  {
+    id: "hero-7",
+    headline: "Collaborate, Innovate, Dominate",
+    description: "We facilitate dynamic team collaboration to solve complex problems and drive innovation.",
+    imageHint: "team collaboration"
+  },
+  {
+    id: "hero-8",
+    headline: "The Architecture of Technology",
+    description: "From clean code to robust infrastructure, we build the technical foundation for your digital ambitions.",
+    imageHint: "programming code"
+  },
+  {
+    id: "hero-9",
+    headline: "Analytics That Drive Action",
+    description: "Transform your data into a strategic asset with our advanced analytics and dashboarding services.",
+    imageHint: "data analytics"
+  },
+  {
+    id: "hero-10",
+    headline: "Secure, Scalable Infrastructure",
+    description: "Power your business with reliable and high-performance server and cloud infrastructure.",
+    imageHint: "server room"
+  },
+  {
+    id: "hero-11",
+    headline: "From Whiteboard to Reality",
+    description: "Our strategic planning sessions help you map out your vision and turn it into an executable plan.",
+    imageHint: "strategy session"
+  },
+  {
+    id: "hero-12",
+    headline: "Navigating the Financial Landscape",
+    description: "Gain a competitive edge with our expert financial analysis and market insights.",
+    imageHint: "financial graph"
+  },
+  {
+    id: "hero-13",
+    headline: "Designed for Productivity",
+    description: "Creating efficient and inspiring workspaces that empower your team to do their best work.",
+    imageHint: "office workspace"
+  }
 ];
 
 export const services = [

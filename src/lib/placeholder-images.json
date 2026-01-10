@@ -35,6 +35,66 @@
       "description": "Portrait of a tech executive.",
       "imageUrl": "https://images.unsplash.com/photo-1584598408453-5163444959e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxleGVjdXRpdmUlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjgwNjI3NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "executive portrait"
+    },
+    {
+      "id": "hero-4",
+      "description": "A developer's desk with multiple monitors showing code.",
+      "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2ODA3NTg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "hero-5",
+      "description": "A modern tech office with open collaboration spaces.",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-4b46a572b786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwb2ZmaWNlfGVufDB8fHx8MTc2ODA1MjQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech office"
+    },
+    {
+      "id": "hero-6",
+      "description": "A business chart showing upward growth on a screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1579225663317-c0251b4369bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMGNoYXJ0fGVufDB8fHx8MTc2ODA3ODc0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business chart"
+    },
+    {
+      "id": "hero-7",
+      "description": "A team collaborating around a digital whiteboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1622675363311-3e1904dc1885?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3Njc5NzkyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "hero-8",
+      "description": "Close-up of lines of code on a dark screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1653387141060-9a9834f47777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZ3JhbW1pbmclMjBjb2RlfGVufDB8fHx8MTc2Nzk5NTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "programming code"
+    },
+    {
+      "id": "hero-9",
+      "description": "An analyst reviewing data analytics on a dashboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXRhJTIwYW5hbHl0aWNzfGVufDB8fHx8MTc2ODA1NzI1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "hero-10",
+      "description": "A server room with glowing lights and network racks.",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZXJ2ZXIlMjByb29tfGVufDB8fHx8MTc2ODA3ODc0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server room"
+    },
+    {
+      "id": "hero-11",
+      "description": "A strategic planning session with notes on a glass wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1620479589423-0abc990883cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJhdGVneSUyMHNlc3Npb258ZW58MHx8fHwxNzY3OTY4OTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strategy session"
+    },
+    {
+      "id": "hero-12",
+      "description": "A financial graph showing market analysis.",
+      "imageUrl": "https://images.unsplash.com/photo-1744473534558-efcd1664d14f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaW5hbmNpYWwlMjBncmFwaHxlbnwwfHx8fDE3Njc5NzYwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial graph"
+    },
+    {
+      "id": "hero-13",
+      "description": "A modern and bright office workspace.",
+      "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvZmZpY2UlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzY4MDc4NzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office workspace"
     }
   ]
 }
