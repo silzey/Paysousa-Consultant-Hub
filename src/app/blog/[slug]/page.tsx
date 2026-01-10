@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
+import { Hero } from '@/components/landing/Hero';
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -24,8 +25,18 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
-      <main className="flex-1 py-12 lg:py-16">
-        <article className="container mx-auto px-4 md:px-6 max-w-4xl">
+      <main className="flex-1">
+        <Hero />
+        <article className="container mx-auto px-4 md:px-6 max-w-4xl py-12 lg:py-16">
+          <header className="mb-8 text-center">
+            <Badge variant="secondary" className="mb-2">{post.category}</Badge>
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-foreground">
+              {post.title}
+            </h1>
+            <p className="mt-2 text-lg text-muted-foreground">
+              By {post.author} on {new Date(post.date).toLocaleDateString()}
+            </p>
+          </header>
           {image && (
             <div className="relative h-[40vh] w-full mb-8 rounded-lg overflow-hidden">
               <Image
@@ -38,15 +49,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               />
             </div>
           )}
-          <header className="mb-8">
-            <Badge variant="secondary" className="mb-2">{post.category}</Badge>
-            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-foreground">
-              {post.title}
-            </h1>
-            <p className="mt-2 text-lg text-muted-foreground">
-              By {post.author} on {new Date(post.date).toLocaleDateString()}
-            </p>
-          </header>
           <div
             className="prose prose-lg dark:prose-invert max-w-none"
             dangerouslySetInnerHTML={{ __html: post.content }}
