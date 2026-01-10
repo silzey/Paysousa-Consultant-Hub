@@ -27,7 +27,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       <Header />
       <main className="flex-1">
         <Hero />
-        <article className="container mx-auto px-4 md:px-6 max-w-4xl py-12 lg:py-16">
+        <article className="container mx-auto px-4 md:px-6 max-w-4xl py-12 lg:py-16 bg-secondary">
           <header className="mb-8 text-center">
             <Badge variant="secondary" className="mb-2">{post.category}</Badge>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-foreground">
