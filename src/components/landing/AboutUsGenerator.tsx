@@ -12,7 +12,8 @@ import { Input } from '@/components/ui/input';
 import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { useToast } from '@/hooks/use-toast';
-import { Bot, Loader2, Send } from 'lucide-react';
+import { Bot, Loader2, Send, Mail } from 'lucide-react';
+import Link from 'next/link';
 
 const initialState: FormState = {
   message: '',
@@ -227,12 +228,12 @@ export function AboutUsGenerator() {
             </form>
           </Card>
           
-          <Card className="bg-background h-full">
+          <Card className="bg-background h-full flex flex-col">
              <CardHeader>
               <CardTitle>Generated Quote</CardTitle>
               <CardDescription>Your AI-crafted quote summary will appear here.</CardDescription>
             </CardHeader>
-            <CardContent>
+            <CardContent className="flex-grow">
               {state.data ? (
                  <div className="prose prose-sm max-w-none text-muted-foreground whitespace-pre-line">{state.data}</div>
               ) : (
@@ -242,6 +243,16 @@ export function AboutUsGenerator() {
                 </div>
               )}
             </CardContent>
+            {state.data && (
+              <CardFooter>
+                <Button asChild size="lg">
+                    <Link href={`mailto:info@paysousa.com?subject=Quote Request&body=${encodeURIComponent(state.data)}`}>
+                        <Mail className="mr-2 h-4 w-4" />
+                        Send
+                    </Link>
+                </Button>
+              </CardFooter>
+            )}
           </Card>
         </div>
       </div>
