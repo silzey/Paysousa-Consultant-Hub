@@ -50,61 +50,55 @@ const prompt = ai.definePrompt({
   name: 'generateAboutUsSectionPrompt',
   input: {schema: GenerateAboutUsSectionInputSchema},
   output: {schema: GenerateAboutUsSectionOutputSchema},
-  prompt: `You are an expert business consultant tasked with creating a professional summary of a client's quote request. Format the output as a clean, polished, and well-organized document suitable for internal review. Use markdown for elegant formatting, structuring the summary like a client intake brief or a professional resume.
+  prompt: `You are an expert business consultant creating a professional intake summary for a new client quote request. Format the output as a formal business letter or a high-end client brief. Use clear headings and bullet points for readability, but maintain a polished, professional tone. Avoid using markdown like '---'.
 
-### QUOTE REQUEST SUMMARY
+**CLIENT INTAKE BRIEF & QUOTE REQUEST**
 
----
+**Date:** {currentDate}
+**RE:** Project Inquiry from {{{fullName}}}
 
-**CLIENT & CONTACT INFORMATION**
-- **Name:** {{{fullName}}}
-- **Company:** {{#if companyName}}{{{companyName}}}{{else}}N/A{{/if}}
-- **Email:** {{{email}}}
-- **Phone:** {{#if phone}}{{{phone}}}{{else}}N/A{{/if}}
-- **Preferred Contact:** {{#if preferredContact}}{{{preferredContact}}}{{else}}N/A{{/if}}
-- **Location:** {{#if location}}{{{location}}}{{else}}N/A{{/if}}
+This document outlines the details of a new project inquiry received.
 
----
+**I. Client Profile**
+   - **Client Name:** {{{fullName}}}
+   - **Company:** {{#if companyName}}{{{companyName}}}{{else}}N/A{{/if}}
+   - **Contact Information:**
+     - **Email:** {{{email}}}
+     - **Phone:** {{#if phone}}{{{phone}}}{{else}}N/A{{/if}}
+     - **Preferred Contact:** {{#if preferredContact}}{{{preferredContact}}}{{else}}Not specified{{/if}}
+   - **Location:** {{#if location}}{{{location}}}{{else}}Not specified{{/if}}
 
-**BUSINESS PROFILE**
-- **Industry:** {{#if industry}}{{{industry}}}{{else}}Not specified{{/if}}
-- **Business Stage:** {{#if businessStage}}{{{businessStage}}}{{else}}Not specified{{/if}}
-- **Number of Employees:** {{#if employees}}{{{employees}}}{{else}}Not specified{{/if}}
+**II. Business Overview**
+   - **Industry:** {{#if industry}}{{{industry}}}{{else}}Not specified{{/if}}
+   - **Business Stage:** {{#if businessStage}}{{{businessStage}}}{{else}}Not specified{{/if}}
+   - **Team Size:** {{#if employees}}{{{employees}}} employees{{else}}Not specified{{/if}}
 
----
+**III. Project Scope & Requirements**
+   - **Services of Interest:**
+     {{#if services}}
+     {{#each services}}
+     - {{{this}}}
+     {{/each}}
+     {{else}}
+     - No specific services selected.
+     {{/if}}
+   - **Digital Solutions:**
+     - **Current Digital Presence:** {{#if hasWebsite}}{{{hasWebsite}}}{{else}}Not specified{{/if}}
+     - **Website URL:** {{#if websiteUrl}}{{{websiteUrl}}}{{else}}N/A{{/if}}
+     - **Needs:** {{#if digitalSolution}}{{{digitalSolution}}}{{else}}Not specified{{/if}}
 
-**PROJECT SCOPE & SERVICES**
+**IV. Project Details & Objectives**
+   - **Primary Goals & Challenges:** {{#if goals}}{{{goals}}}{{else}}Not specified.{{/if}}
+   - **Project Timeline:** {{#if timeline}}{{{timeline}}}{{else}}Not specified.{{/if}}
+   - **Estimated Budget:** {{#if budget}}{{{budget}}}{{else}}Not specified.{{/if}}
 
-**Interested In:**
-{{#if services}}
-{{#each services}}
-- {{{this}}}
-{{/each}}
-{{else}}
-- No services specified.
-{{/if}}
+**V. Additional Context & Notes**
+   - **Regulatory Environment:** {{#if isRegulated}}{{{isRegulated}}}{{#if regulatedIndustry}} ({{{regulatedIndustry}}}){{/if}}{{else}}No{{/if}}
+   - **Urgency Level:** {{#if isUrgent}}{{{isUrgent}}}{{else}}Standard{{/if}}
+   - **Source:** {{#if referralSource}}Referred via {{{referralSource}}}{{else}}Not specified{{/if}}
+   - **Additional Client Notes:** {{#if additionalNotes}}{{{additionalNotes}}}{{else}}None.{{/if}}
 
-**Digital Needs:**
-- **Current Website/App:** {{#if hasWebsite}}{{{hasWebsite}}}{{else}}Not specified{{/if}}
-- **Website URL:** {{#if websiteUrl}}{{{websiteUrl}}}{{else}}N/A{{/if}}
-- **Desired Solution:** {{#if digitalSolution}}{{{digitalSolution}}}{{else}}Not specified{{/if}}
-
----
-
-**PROJECT DETAILS**
-- **Goals & Challenges:** {{#if goals}}{{{goals}}}{{else}}Not specified{{/if}}
-- **Timeline:** {{#if timeline}}{{{timeline}}}{{else}}Not specified{{/if}}
-- **Budget:** {{#if budget}}{{{budget}}}{{else}}Not specified{{/if}}
-
----
-
-**ADDITIONAL CONTEXT**
-- **Regulated Industry:** {{#if isRegulated}}{{{isRegulated}}}{{#if regulatedIndustry}} ({{{regulatedIndustry}}}){{/if}}{{else}}No{{/if}}
-- **Urgency:** {{#if isUrgent}}{{{isUrgent}}}{{else}}No{{/if}}
-- **Referral Source:** {{#if referralSource}}{{{referralSource}}}{{else}}Not specified{{/if}}
-- **Additional Notes:** {{#if additionalNotes}}{{{additionalNotes}}}{{else}}None{{/if}}
-
-Format the output as a single string for the 'aboutUsSection' field. Ensure it is professional, readable, and easy to scan.
+This summary serves as the basis for our initial assessment and proposal.
   `,
 });
 
@@ -115,7 +109,7 @@ const generateAboutUsSectionFlow = ai.defineFlow(
     outputSchema: GenerateAboutUsSectionOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
+    const {output} = await prompt({...input, currentDate: new Date().toLocaleDateString()});
     return output!;
   }
 );
