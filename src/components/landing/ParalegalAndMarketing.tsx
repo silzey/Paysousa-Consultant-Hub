@@ -2,7 +2,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { paralegalServices, marketingServices, marketingAndAnalysis, legalResearchServices, businessAndLegalConsulting } from "@/lib/data";
 
-export function ParalegalAndMarketing() {
+export function SpecializedServices() {
   return (
     <section id="paralegal-marketing" className="py-12 lg:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">

@@ -5,7 +5,7 @@ import { Process } from "@/components/landing/Process";
 import { Testimonials } from "@/components/landing/Testimonials";
 import { AboutUsGenerator } from "@/components/landing/AboutUsGenerator";
 import { BlaqueMasque } from "@/components/landing/BlaqueMasque";
-import { ParalegalAndMarketing } from "@/components/landing/ParalegalAndMarketing";
+import { SpecializedServices } from "@/components/landing/SpecializedServices";
 import { Pricing } from "@/components/landing/Pricing";
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
@@ -19,7 +19,7 @@ export default function Home() {
         <Services />
         <Process />
         <BlaqueMasque />
-        <ParalegalAndMarketing />
+        <SpecializedServices />
         <Testimonials />
         <Pricing />
         <AboutUsGenerator />
