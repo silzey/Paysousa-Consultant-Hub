@@ -1,3 +1,6 @@
+
+'use client';
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -10,15 +13,24 @@ import {
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { heroSlides } from "@/lib/data";
+import Autoplay from "embla-carousel-autoplay";
+import React from 'react';
 
 export function Hero() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 3000, stopOnInteraction: true })
+  );
+
   return (
     <section className="w-full">
       <Carousel
+        plugins={[plugin.current]}
         className="w-full"
         opts={{
           loop: true,
         }}
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
       >
         <CarouselContent>
           {heroSlides.map((slide) => {
