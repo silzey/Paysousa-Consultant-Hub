@@ -5,7 +5,7 @@ import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
 import { Button } from '@/components/ui/button';
 import { Hero } from '@/components/landing/Hero';
-import { BlogCarousel } from '@/components/landing/BlogCarousel';
+import { BlogGrid } from '@/components/landing/BlogCarousel';
 
 export default function BlogPage() {
   const postsByDate = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
@@ -37,7 +37,7 @@ export default function BlogPage() {
                 ))}
                 </div>
             </div>
-            <BlogCarousel posts={postsByDate} />
+            <BlogGrid posts={postsByDate} />
             </div>
         </div>
       </main>

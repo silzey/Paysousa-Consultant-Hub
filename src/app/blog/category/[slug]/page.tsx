@@ -6,7 +6,7 @@ import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
 import { Button } from '@/components/ui/button';
 import { Hero } from '@/components/landing/Hero';
-import { BlogCarousel } from '@/components/landing/BlogCarousel';
+import { BlogGrid } from '@/components/landing/BlogCarousel';
 
 export default function CategoryPage({ params }: { params: { slug: string } }) {
   const { slug } = params;
@@ -48,7 +48,7 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
                 ))}
                 </div>
             </div>
-            <BlogCarousel posts={postsForCategory} />
+            <BlogGrid posts={postsForCategory} />
             </div>
         </div>
       </main>
