@@ -1,0 +1,63 @@
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { paralegalServices, marketingServices } from "@/lib/data";
+
+export function ParalegalAndMarketing() {
+  return (
+    <section id="paralegal-marketing" className="py-12 lg:py-24 bg-secondary">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
+            Specialized Support Services
+          </h2>
+          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+            Integrated paralegal and marketing expertise to support your business at every stage.
+          </p>
+        </div>
+        
+        <Tabs defaultValue="paralegal" className="w-full max-w-4xl mx-auto">
+          <TabsList className="grid w-full grid-cols-2">
+            <TabsTrigger value="paralegal">Paralegal Services</TabsTrigger>
+            <TabsTrigger value="marketing">Marketing & Analytics</TabsTrigger>
+          </TabsList>
+          <TabsContent value="paralegal">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+              {paralegalServices.map((service, index) => (
+                <Card key={index} className="flex flex-col">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                     <div className="bg-primary/10 p-3 rounded-full">
+                        <service.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline text-lg">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">{service.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+             <p className="text-center text-sm text-muted-foreground mt-6">Known for fast turnaround times, helping clients meet deadlines without sacrificing accuracy.</p>
+          </TabsContent>
+          <TabsContent value="marketing">
+             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+              {marketingServices.services.map((service, index) => (
+                <Card key={index} className="flex flex-col">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                     <div className="bg-primary/10 p-3 rounded-full">
+                        <service.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline text-lg">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">{service.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <p className="text-center text-sm text-muted-foreground mt-6">Collaborating with marketing agencies to deliver cohesive and powerful campaigns.</p>
+          </TabsContent>
+        </Tabs>
+      </div>
+    </section>
+  );
+}

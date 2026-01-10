@@ -1,0 +1,212 @@
+import {
+  MapPin,
+  Lightbulb,
+  Building,
+  ScrollText,
+  TrendingUp,
+  ShieldCheck,
+  Users,
+  Landmark,
+  Briefcase,
+  Building2,
+  HeartHandshake,
+  FileText,
+  BarChart3,
+  Megaphone,
+  Type,
+} from 'lucide-react';
+
+export const navLinks = [
+  { name: 'Services', href: '#services' },
+  { name: 'Process', href: '#process' },
+  { name: 'About', href: '#about' },
+  { name: 'Pricing', href: '#pricing' },
+];
+
+export const heroSlides = [
+  {
+    id: "hero-1",
+    headline: "Strategic Insight for Modern Business",
+    description: "We blend operational expertise and compliance-driven execution to build, scale, and optimize your business.",
+    imageHint: "modern office"
+  },
+  {
+    id: "hero-2",
+    headline: "Data-Driven Growth Strategies",
+    description: "Unlock your potential with custom KPIs, analytics dashboards, and strategies engineered for sustainable success.",
+    imageHint: "data visualization"
+  },
+  {
+    id: "hero-3",
+    headline: "Your Partner in Compliance and Operations",
+    description: "From business setup to marketing compliance, we provide the framework for you to operate with confidence.",
+    imageHint: "team working"
+  },
+];
+
+export const services = [
+  {
+    icon: MapPin,
+    title: 'Location & Build-Out',
+    description:
+      'We support site selection, zoning strategy, and build-out planning to ensure your physical space meets regulatory requirements while supporting efficient operations.',
+  },
+  {
+    icon: Lightbulb,
+    title: 'Product Strategy & Vendor Sourcing',
+    description:
+      'We shape product strategy, pricing, and market positioning while sourcing vetted vendors and partners aligned with your quality standards, timelines, and financial goals.',
+  },
+  {
+    icon: Building,
+    title: 'Business Setup & Operations',
+    description:
+      'From entity formation to SOP development, we establish operational frameworks that promote consistency, scalability, and compliance from day one.',
+  },
+  {
+    icon: ScrollText,
+    title: 'Licensing & Compliance',
+    description:
+      'We guide licensing strategy and application support while building compliant marketing and branding systems that differentiate your business without regulatory risk.',
+  },
+  {
+    icon: TrendingUp,
+    title: 'Turnaround & Growth',
+    description:
+      'For businesses facing challenges or preparing to scale, we identify gaps, stabilize operations, and implement growth strategies rooted in data and accountability.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Financial & Risk Management',
+    description:
+      'We assist with budgeting, forecasting, cash-flow planning, and risk mitigation to protect your business and support sustainable decision-making.',
+  },
+  {
+    icon: Users,
+    title: 'Staffing & Training',
+    description:
+      'We design organizational structures, hiring strategies, and training programs that build capable teams aligned with operational excellence and compliance standards.',
+  },
+  {
+    icon: Landmark,
+    title: 'Tax and Tax Preparations',
+    description:
+      'We provide essential advertising, marketing execution, and performance tracking to support visibility, engagement, and measurable growth, along with tax preparation.',
+  },
+];
+
+export const processStages = [
+  {
+    title: '1. Discovery & Planning',
+    subtitle: 'Analysis, Strategy, Foundations',
+    description:
+      'We begin by thoroughly analyzing your business, market, and objectives. This stage is about building a strong strategic foundation for everything that follows.',
+  },
+  {
+    title: '2. Design & Development',
+    subtitle: 'Crafting, Design, Development',
+    description:
+      'Leveraging insights from the discovery phase, we design and develop custom solutions, from operational frameworks and product strategies to branding and digital platforms.',
+  },
+  {
+    title: '3. Implementation & Optimization',
+    subtitle: 'Execution, Launch, Optimization',
+    description:
+      'We oversee the execution and launch of the strategies we’ve developed. Post-launch, we continuously monitor performance and optimize for growth and efficiency.',
+  },
+];
+
+export const testimonials = [
+  {
+    id: 'testimonial-1',
+    name: 'Alex Johnson',
+    company: 'Innovate Inc.',
+    quote:
+      'Paysousa’s team transformed our operations. Their insights into product strategy and vendor sourcing were game-changers for our bottom line. Truly a partner in growth.',
+    imageId: 'testimonial-1',
+  },
+  {
+    id: 'testimonial-2',
+    name: 'Samantha Lee',
+    company: 'NextGen Solutions',
+    quote:
+      'The compliance and licensing process was daunting, but Paysousa navigated it with incredible expertise and speed. Their turnaround time is unmatched. Highly recommend!',
+    imageId: 'testimonial-2',
+  },
+  {
+    id: 'testimonial-3',
+    name: 'Michael Chen',
+    company: 'Growth Ventures',
+    quote:
+      'We were facing significant operational challenges. The turnaround strategy developed by Paysousa not only stabilized our business but set us on a path to unprecedented growth.',
+    imageId: 'testimonial-3',
+  },
+];
+
+export const blaqueMasque = {
+  title: 'The "Blaque Masque" Methodology',
+  description:
+    "At the heart of Paysousa is our proprietary 'Blaque Masque' methodology. It's an integrated approach that combines 'black mapping'—a deep, investigative analysis of market and operational landscapes—with proven theoretical frameworks and data-driven engineering principles. This allows us to uncover hidden opportunities, anticipate challenges, and architect robust strategies that are both innovative and practical. We don't just solve problems; we engineer sustainable success.",
+};
+
+export const paralegalServices = [
+  {
+    icon: Briefcase,
+    title: 'Business Law',
+    description: 'Support for entity formation, corporate governance, and day-to-day business legal needs.',
+  },
+  {
+    icon: Building2,
+    title: 'Corporate Law',
+    description: 'Assistance with mergers, acquisitions, and ensuring corporate compliance at every level.',
+  },
+  {
+    icon: HeartHandshake,
+    title: 'Family Law',
+    description: 'Providing discreet and professional paralegal support for family law matters.',
+  },
+  {
+    icon: FileText,
+    title: 'Contracts',
+    description: 'Drafting, reviewing, and managing contracts to protect your business interests.',
+  },
+];
+
+export const marketingServices = {
+    title: "Marketing & Analytics",
+    services: [
+        {
+            icon: Megaphone,
+            title: "Advertising & SEO",
+            description: "Providing essential advertising, SEO strategies, and social media management to enhance online visibility and drive engagement."
+        },
+        {
+            icon: BarChart3,
+            title: "Performance Analytics",
+            description: "Managing and tracking social media performance using tools like Sprout Social and GA4. We monitor KPIs and prepare monthly reports with actionable insights."
+        },
+        {
+            icon: Type,
+            title: "Content & Documentation",
+            description: "Paralegal services to support campaigns, including documentation preparation, regulatory filings, and compliance reviews for marketing materials."
+        }
+    ]
+}
+
+export const pricingTiers = [
+    { service: 'Location & Build-Out Consulting', price: 'Starts at $5,000' },
+    { service: 'Product Strategy & Vendor Sourcing', price: 'Starts at $4,500' },
+    { service: 'Business Setup & Operations', price: 'Starts at $6,000' },
+    { service: 'Licensing, Marketing & Branding', price: 'Starts at $7,000' },
+    { service: 'Compliance & Paralegal Services', price: 'Retainers from $1,500/mo' },
+    { service: 'Turnaround & Growth Consulting', price: 'Custom Quote' },
+    { service: 'Financial, Risk Management & Tax', price: 'Starts at $5,500' },
+    { service: 'Staffing & Training', price: 'Starts at $4,000' },
+    { service: 'Marketing, Advertising & Performance Analytics', price: 'Retainers from $2,500/mo' },
+    { service: 'Bundled Packages', price: 'Discounted Rates Available' },
+];
+
+export const accessibility = {
+    title: "Accessibility Statement",
+    content: "Paysousa is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards. The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. We are working towards conforming to WCAG 2.1 level AA. While we strive to adhere to the accepted guidelines and standards for accessibility and usability, it is not always possible to do so in all areas of the website. We are aware that some third-party content may not be fully compliant. For any assistance or to report an issue, please contact us at info@paysousa.com."
+}
