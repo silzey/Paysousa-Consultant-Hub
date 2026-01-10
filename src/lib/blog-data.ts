@@ -1,3 +1,4 @@
+
 export const blogPosts = [
   {
     slug: 'strategic-site-selection-for-retail',
@@ -17,6 +18,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-30',
     category: 'Location & Build-Out Consulting',
+    categorySlug: 'location-build-out-consulting',
     imageId: 'hero-1',
   },
   {
@@ -37,6 +39,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-29',
     category: 'Product Strategy & Vendor Sourcing',
+    categorySlug: 'product-strategy-vendor-sourcing',
     imageId: 'hero-2',
   },
   {
@@ -57,6 +60,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-28',
     category: 'Business Setup & Operations',
+    categorySlug: 'business-setup-operations',
     imageId: 'hero-3',
   },
   {
@@ -77,6 +81,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-27',
     category: 'Licensing, Marketing & Branding',
+    categorySlug: 'licensing-marketing-branding',
     imageId: 'testimonial-1',
   },
   {
@@ -97,6 +102,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-26',
     category: 'Compliance & Paralegal Services',
+    categorySlug: 'compliance-paralegal-services',
     imageId: 'testimonial-2',
   },
   {
@@ -117,6 +123,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-25',
     category: 'Turnaround & Growth Consulting',
+    categorySlug: 'turnaround-growth-consulting',
     imageId: 'testimonial-3',
   },
    {
@@ -137,6 +144,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-24',
     category: 'Financial, Risk Management & Tax',
+    categorySlug: 'financial-risk-management-tax',
     imageId: 'hero-1',
   },
   {
@@ -157,6 +165,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-23',
     category: 'Staffing & Training',
+    categorySlug: 'staffing-training',
     imageId: 'hero-2',
   },
   {
@@ -177,6 +186,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-22',
     category: 'Marketing, Advertising & Performance Analytics',
+    categorySlug: 'marketing-advertising-performance-analytics',
     imageId: 'hero-3',
   },
   {
@@ -197,6 +207,7 @@ export const blogPosts = [
     author: 'Paysousa Team',
     date: '2024-07-21',
     category: 'Bundled Packages',
+    categorySlug: 'bundled-packages',
     imageId: 'testimonial-1',
   },
 ];

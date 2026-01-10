@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { blogPosts } from '@/lib/blog-data';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
@@ -6,9 +7,15 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
+import { Button } from '@/components/ui/button';
 
 export default function BlogPage() {
   const postsByDate = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+  
+  const categories = [...new Set(blogPosts.map(post => post.category))].map(category => {
+    const post = blogPosts.find(p => p.category === category);
+    return { name: category, slug: post!.categorySlug };
+  });
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -22,6 +29,13 @@ export default function BlogPage() {
             <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
               Explore articles on business strategy, operational excellence, and growth.
             </p>
+            <div className="flex justify-center flex-wrap gap-2 mt-6">
+              {categories.map((category) => (
+                <Button key={category.slug} asChild variant="outline">
+                  <Link href={`/blog/category/${category.slug}`}>{category.name}</Link>
+                </Button>
+              ))}
+            </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {postsByDate.map((post) => {
