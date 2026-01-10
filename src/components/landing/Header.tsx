@@ -26,7 +26,7 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-4 ml-auto">
             <Button asChild className="hidden md:inline-flex">
-              <Link href="#contact">Get a Quote</Link>
+              <Link href="/#contact">Get a Quote</Link>
             </Button>
             <Sheet>
               <SheetTrigger asChild>
@@ -51,7 +51,7 @@ export function Header() {
                     </Link>
                   ))}
                    <Button asChild>
-                      <Link href="#contact">Get a Quote</Link>
+                      <Link href="/#contact">Get a Quote</Link>
                     </Button>
                 </div>
               </SheetContent>

@@ -28,11 +28,11 @@ import {
 } from 'lucide-react';
 
 export const navLinks = [
-  { name: 'Services', href: '#services' },
-  { name: 'Process', href: '#process' },
+  { name: 'Services', href: '/#services' },
+  { name: 'Process', href: '/#process' },
   { name: 'Blog', href: '/blog' },
-  { name: 'About', href: '#about' },
-  { name: 'Pricing', href: '#pricing' },
+  { name: 'About', href: '/#about' },
+  { name: 'Pricing', href: '/#pricing' },
 ];
 
 export const heroSlides = [
