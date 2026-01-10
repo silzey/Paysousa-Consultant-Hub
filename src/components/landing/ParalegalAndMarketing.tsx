@@ -1,6 +1,6 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { paralegalServices, marketingServices } from "@/lib/data";
+import { paralegalServices, marketingServices, marketingAndAnalysis } from "@/lib/data";
 
 export function ParalegalAndMarketing() {
   return (
@@ -15,13 +15,14 @@ export function ParalegalAndMarketing() {
           </p>
         </div>
         
-        <Tabs defaultValue="paralegal" className="w-full max-w-4xl mx-auto">
-          <TabsList className="grid w-full grid-cols-2">
+        <Tabs defaultValue="paralegal" className="w-full max-w-6xl mx-auto">
+          <TabsList className="grid w-full grid-cols-3">
             <TabsTrigger value="paralegal">Paralegal Services</TabsTrigger>
-            <TabsTrigger value="marketing">Marketing & Analytics</TabsTrigger>
+            <TabsTrigger value="marketing">Marketing Execution</TabsTrigger>
+            <TabsTrigger value="analysis">Marketing & Analysis</TabsTrigger>
           </TabsList>
           <TabsContent value="paralegal">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
               {paralegalServices.map((service, index) => (
                 <Card key={index} className="flex flex-col">
                   <CardHeader className="flex flex-row items-center gap-4">
@@ -55,6 +56,24 @@ export function ParalegalAndMarketing() {
               ))}
             </div>
             <p className="text-center text-sm text-muted-foreground mt-6">Collaborating with marketing agencies to deliver cohesive and powerful campaigns.</p>
+          </TabsContent>
+          <TabsContent value="analysis">
+             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+              {marketingAndAnalysis.services.map((service, index) => (
+                <Card key={index} className="flex flex-col">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                     <div className="bg-primary/10 p-3 rounded-full">
+                        <service.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline text-lg">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">{service.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <p className="text-center text-sm text-muted-foreground mt-6">Data-driven insights to fuel your marketing and business strategy.</p>
           </TabsContent>
         </Tabs>
       </div>

@@ -14,6 +14,10 @@ import {
   BarChart3,
   Megaphone,
   Type,
+  LineChart,
+  Target,
+  FileSearch,
+  LayoutGrid,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -192,6 +196,32 @@ export const marketingServices = {
         }
     ]
 }
+
+export const marketingAndAnalysis = {
+    title: "Marketing & Analysis",
+    services: [
+      {
+        icon: LineChart,
+        title: "Market Analysis",
+        description: "In-depth market research, competitive analysis, and trend forecasting to identify opportunities and inform strategy.",
+      },
+      {
+        icon: Target,
+        title: "Audience Segmentation",
+        description: "Defining and understanding your target audience through demographic, psychographic, and behavioral analysis.",
+      },
+      {
+        icon: FileSearch,
+        title: "SEO & Content Strategy",
+        description: "Developing a content marketing and SEO strategy that drives organic traffic and establishes thought leadership.",
+      },
+      {
+        icon: LayoutGrid,
+        title: "Campaign Planning",
+        description: "Designing integrated marketing campaigns across multiple channels to achieve specific business goals.",
+      },
+    ],
+  };
 
 export const pricingTiers = [
     { service: 'Location & Build-Out Consulting', price: 'Starts at $5,000' },
