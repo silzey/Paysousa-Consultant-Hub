@@ -26,9 +26,9 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
-      <main className="flex-1">
+      <main className="flex-1 bg-secondary">
         <Hero />
-        <div className="py-12 lg:py-24 bg-secondary">
+        <div className="py-12 lg:py-24">
             <div className="container mx-auto px-4 md:px-6">
             <div className="text-center mb-12">
                 <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl font-headline">
