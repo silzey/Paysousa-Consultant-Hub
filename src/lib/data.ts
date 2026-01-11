@@ -31,7 +31,14 @@ import {
   Combine,
   Ticket,
   Palette,
+  type LucideIcon,
 } from 'lucide-react';
+
+export type Service = {
+  icon: string;
+  title: string;
+  description: string;
+};
 
 export const navLinks = [
   { name: 'Services', href: '/#services' },
@@ -122,57 +129,57 @@ export const heroSlides = [
   }
 ];
 
-export const services = [
+export const services: Service[] = [
   {
-    icon: MapPin,
+    icon: 'MapPin',
     title: 'Location & Build-Out',
     description:
       'We support site selection, zoning strategy, and build-out planning to ensure your physical space meets regulatory requirements while supporting efficient operations.',
   },
   {
-    icon: Lightbulb,
+    icon: 'Lightbulb',
     title: 'Product Strategy & Vendor Sourcing',
     description:
       'We shape product strategy, pricing, and market positioning while sourcing vetted vendors and partners aligned with your quality standards, timelines, and financial goals.',
   },
   {
-    icon: Building,
+    icon: 'Building',
     title: 'Business Setup & Operations',
     description:
       'From entity formation to SOP development, we establish operational frameworks that promote consistency, scalability, and compliance from day one.',
   },
   {
-    icon: ScrollText,
+    icon: 'ScrollText',
     title: 'Licensing & Compliance',
     description:
       'We guide licensing strategy and application support while building compliant marketing and branding systems that differentiate your business without regulatory risk.',
   },
   {
-    icon: TrendingUp,
+    icon: 'TrendingUp',
     title: 'Turnaround & Growth',
     description:
       'For businesses facing challenges or preparing to scale, we identify gaps, stabilize operations, and implement growth strategies rooted in data and accountability.',
   },
   {
-    icon: ShieldCheck,
+    icon: 'ShieldCheck',
     title: 'Financial & Risk Management',
     description:
       'We assist with budgeting, forecasting, cash-flow planning, and risk mitigation to protect your business and support sustainable decision-making.',
   },
   {
-    icon: Users,
+    icon: 'Users',
     title: 'Staffing & Training',
     description:
       'We design organizational structures, hiring strategies, and training programs that build capable teams aligned with operational excellence and compliance standards.',
   },
   {
-    icon: Landmark,
+    icon: 'Landmark',
     title: 'Tax and Tax Preparations',
     description:
       'We provide essential advertising, marketing execution, and performance tracking to support visibility, engagement, and measurable growth, along with tax preparation.',
   },
   {
-    icon: Package,
+    icon: 'Package',
     title: 'Bundled Packages',
     description: 'We provide bundled packages to support your business at every stage.'
   }

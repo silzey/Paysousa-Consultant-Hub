@@ -2,13 +2,13 @@
 'use client';
 
 import Link from 'next/link';
-import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { iconMap } from './IconMap';
 
 interface Category {
   name: string;
   slug: string;
-  icon?: LucideIcon;
+  icon?: string;
 }
 
 interface CategoryScrollerProps {
@@ -35,7 +35,7 @@ export function CategoryScroller({ categories, currentSlug }: CategoryScrollerPr
             </div>
           </Link>
           {categories.map((category) => {
-            const Icon = category.icon;
+            const Icon = category.icon ? iconMap[category.icon] : null;
             return (
               <Link key={category.slug} href={`/blog/category/${category.slug}`} passHref>
                 <div className="flex flex-col items-center gap-2 flex-shrink-0 w-24">

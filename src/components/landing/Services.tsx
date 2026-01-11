@@ -1,5 +1,6 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { services } from "@/lib/data";
+import { iconMap } from "./IconMap";
 
 export function Services() {
   return (
@@ -16,13 +17,13 @@ export function Services() {
         <div className="w-full max-w-4xl mx-auto">
            <Accordion type="single" collapsible className="w-full space-y-4">
               {services.map((service, index) => {
-                  const Icon = service.icon;
+                  const Icon = iconMap[service.icon];
                   return(
                       <AccordionItem key={index} value={`item-${index}`} className="border rounded-lg bg-card px-4">
                           <AccordionTrigger className="text-lg font-medium hover:no-underline">
                             <div className="flex items-center gap-4">
                                <div className="bg-primary/10 p-3 rounded-full">
-                                  <Icon className="w-6 h-6 text-primary" />
+                                  {Icon && <Icon className="w-6 h-6 text-primary" />}
                               </div>
                               {service.title}
                             </div>
