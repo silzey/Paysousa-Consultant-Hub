@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { blogPosts } from '@/lib/blog-data';
@@ -9,6 +8,7 @@ import { Hero } from '@/components/landing/Hero';
 import { BlogGrid } from '@/components/landing/BlogCarousel';
 import { CategoryScroller } from '@/components/landing/CategoryScroller';
 import { services } from '@/lib/data';
+import { ArrowLeft } from 'lucide-react';
 
 export default function CategoryPage({ params }: { params: { slug: string } }) {
   const { slug } = params;
@@ -36,6 +36,12 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
         <Hero />
         <div className="py-12 lg:py-24">
             <div className="container mx-auto px-4 md:px-6">
+            <Button asChild variant="outline" className="mb-8">
+                <Link href="/blog" className="flex items-center gap-2">
+                    <ArrowLeft />
+                    Back to all posts
+                </Link>
+            </Button>
             <div className="text-center mb-12">
                 <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl font-headline">
                 {categoryName}

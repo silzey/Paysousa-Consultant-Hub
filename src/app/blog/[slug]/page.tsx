@@ -6,6 +6,9 @@ import { Badge } from '@/components/ui/badge';
 import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
 import { Hero } from '@/components/landing/Hero';
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
+import { ArrowLeft } from 'lucide-react';
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -25,16 +28,24 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
-      <main className="flex-1">
+      <main className="flex-1 bg-secondary">
         <Hero />
-        <article className="container mx-auto px-4 md:px-6 max-w-4xl py-12 lg:py-16 bg-secondary">
+        <article className="container mx-auto px-4 md:px-6 max-w-4xl py-12 lg:py-16">
+          <Button asChild variant="outline" className="mb-8">
+            <Link href="/blog" className="flex items-center gap-2">
+                <ArrowLeft />
+                Back to all posts
+            </Link>
+          </Button>
           <header className="mb-8 text-center">
-            <Badge variant="secondary" className="mb-2">{post.category}</Badge>
+            <Link href={`/blog/category/${post.categorySlug}`}>
+                <Badge variant="secondary" className="mb-2">{post.category}</Badge>
+            </Link>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-headline text-foreground">
               {post.title}
             </h1>
             <p className="mt-2 text-lg text-muted-foreground">
-              By {post.author} on {new Date(post.date).toLocaleDateString()}
+              By {post.author} on {new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}
             </p>
           </header>
           {image && (
