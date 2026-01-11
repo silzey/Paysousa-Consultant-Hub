@@ -27,7 +27,7 @@ export function Pricing() {
 
         <Card className="max-w-4xl mx-auto mb-12">
             <CardContent className="p-6">
-                <Accordion type="single" collapsible className="w-full" defaultValue="item-1">
+                <Accordion type="single" collapsible className="w-full">
                     <AccordionItem value="item-1">
                         <AccordionTrigger className="text-xl font-bold hover:no-underline font-headline">
                           Market Pricing Guide
