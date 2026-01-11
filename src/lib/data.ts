@@ -348,16 +348,66 @@ export const businessAndLegalConsulting = [
 ];
 
 export const pricingTiers = [
-    { service: 'Location & Build-Out Consulting', price: 'Starts at $5,000' },
-    { service: 'Product Strategy & Vendor Sourcing', price: 'Starts at $4,500' },
-    { service: 'Business Setup & Operations', price: 'Starts at $6,000' },
-    { service: 'Licensing, Marketing & Branding', price: 'Starts at $7,000' },
-    { service: 'Compliance & Paralegal Services', price: 'Retainers from $1,500/mo' },
-    { service: 'Turnaround & Growth Consulting', price: 'Custom Quote' },
-    { service: 'Financial, Risk Management & Tax', price: 'Starts at $5,500' },
-    { service: 'Staffing & Training', price: 'Starts at $4,000' },
-    { service: 'Marketing, Advertising & Performance Analytics', price: 'Retainers from $2,500/mo' },
-    { service: 'Bundled Packages', price: 'Discounted Rates Available' },
+    { 
+        service: 'Location & Build-Out Consulting', 
+        price: 'Starts at $5,000',
+        icon: MapPin,
+        description: 'We support site selection, zoning strategy, and build-out planning to ensure your physical space meets regulatory requirements while supporting efficient operations.'
+    },
+    { 
+        service: 'Product Strategy & Vendor Sourcing', 
+        price: 'Starts at $4,500',
+        icon: Lightbulb,
+        description: 'We shape product strategy, pricing, and market positioning while sourcing vetted vendors and partners aligned with your quality standards, timelines, and financial goals.'
+    },
+    { 
+        service: 'Business Setup & Operations', 
+        price: 'Starts at $6,000',
+        icon: Building,
+        description: 'From entity formation to SOP development, we establish operational frameworks that promote consistency, scalability, and compliance from day one.'
+    },
+    { 
+        service: 'Licensing, Marketing & Branding', 
+        price: 'Starts at $7,000',
+        icon: ScrollText,
+        description: 'We guide licensing strategy and application support while building compliant marketing and branding systems that differentiate your business without regulatory risk.'
+    },
+    { 
+        service: 'Compliance & Paralegal Services', 
+        price: 'Retainers from $1,500/mo',
+        icon: Gavel,
+        description: 'Integrated paralegal services provide a critical layer of support that goes far beyond administrative tasks, from corporate governance to contract management.'
+    },
+    { 
+        service: 'Turnaround & Growth Consulting', 
+        price: 'Custom Quote',
+        icon: TrendingUp,
+        description: 'For businesses facing challenges or preparing to scale, we identify gaps, stabilize operations, and implement growth strategies rooted in data and accountability.'
+    },
+    { 
+        service: 'Financial, Risk Management & Tax', 
+        price: 'Starts at $5,500',
+        icon: ShieldCheck,
+        description: 'We assist with budgeting, forecasting, cash-flow planning, and risk mitigation to protect your business and support sustainable decision-making.'
+    },
+    { 
+        service: 'Staffing & Training', 
+        price: 'Starts at $4,000',
+        icon: Users,
+        description: 'We design organizational structures, hiring strategies, and training programs that build capable teams aligned with operational excellence and compliance standards.'
+    },
+    { 
+        service: 'Marketing, Advertising & Performance Analytics', 
+        price: 'Retainers from $2,500/mo',
+        icon: LineChart,
+        description: 'We provide essential advertising, marketing execution, and performance tracking to support visibility, engagement, and measurable growth.'
+    },
+    { 
+        service: 'Bundled Packages', 
+        price: 'Discounted Rates Available',
+        icon: Package,
+        description: 'Integrate multiple consulting services into a cohesive strategy to create synergistic effects, drive efficiency, and deliver a greater return on investment.'
+    },
 ];
 
 export const whiteLabelServices = [

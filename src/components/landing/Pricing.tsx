@@ -29,7 +29,7 @@ export function Pricing() {
         <Card className="max-w-4xl mx-auto mb-12">
             <CardContent className="p-6">
                 <Accordion type="single" collapsible className="w-full">
-                    <AccordionItem value="item-1">
+                    <AccordionItem value="item-1" className="border-b-0">
                         <AccordionTrigger className="text-xl font-bold hover:no-underline font-headline">
                           <div className="flex items-center gap-4">
                               <div className="bg-primary/10 p-3 rounded-full">
@@ -38,24 +38,31 @@ export function Pricing() {
                               Market Pricing Guide
                           </div>
                         </AccordionTrigger>
-                        <AccordionContent className="pt-4">
-                           <p className="text-muted-foreground mb-6">Transparent pricing for our range of expert consulting services.</p>
-                           <Table>
-                              <TableHeader>
-                                <TableRow>
-                                  <TableHead className="font-headline">Service</TableHead>
-                                  <TableHead className="text-right font-headline">Starting Price</TableHead>
-                                </TableRow>
-                              </TableHeader>
-                              <TableBody>
-                                {pricingTiers.map((tier) => (
-                                  <TableRow key={tier.service}>
-                                    <TableCell className="font-medium">{tier.service}</TableCell>
-                                    <TableCell className="text-right text-muted-foreground">{tier.price}</TableCell>
-                                  </TableRow>
-                                ))}
-                              </TableBody>
-                            </Table>
+                        <AccordionContent className="pt-4 space-y-4">
+                           <p className="text-muted-foreground">Transparent pricing for our range of expert consulting services.</p>
+                            {pricingTiers.map((tier, index) => {
+                                const Icon = tier.icon;
+                                return (
+                                <Accordion key={index} type="single" collapsible className="w-full border rounded-lg px-4">
+                                    <AccordionItem value={`sub-item-${index}`} className="border-b-0">
+                                        <AccordionTrigger className="text-lg font-medium hover:no-underline">
+                                            <div className="flex items-center gap-4">
+                                                <div className="bg-primary/10 p-3 rounded-full">
+                                                    <Icon className="w-6 h-6 text-primary" />
+                                                </div>
+                                                <div className="text-left">
+                                                    {tier.service}
+                                                    <p className="text-sm font-normal text-muted-foreground">{tier.price}</p>
+                                                </div>
+                                            </div>
+                                        </AccordionTrigger>
+                                        <AccordionContent className="pt-2 text-muted-foreground">
+                                           <p className="mb-4">{tier.description}</p>
+                                        </AccordionContent>
+                                    </AccordionItem>
+                                </Accordion>
+                                )
+                            })}
                         </AccordionContent>
                     </AccordionItem>
                 </Accordion>
@@ -65,7 +72,7 @@ export function Pricing() {
         <Card className="max-w-4xl mx-auto">
             <CardContent className="p-6">
                 <Accordion type="single" collapsible className="w-full">
-                    <AccordionItem value="item-1">
+                    <AccordionItem value="item-1" className="border-b-0">
                         <AccordionTrigger className="text-xl font-bold hover:no-underline font-headline">
                             White Label Packages
                         </AccordionTrigger>
