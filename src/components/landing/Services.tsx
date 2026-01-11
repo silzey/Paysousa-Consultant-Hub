@@ -1,4 +1,4 @@
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { services } from "@/lib/data";
 
 export function Services() {
@@ -13,20 +13,27 @@ export function Services() {
             A comprehensive suite of services to build, stabilize, and grow your business.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {services.map((service, index) => (
-            <Card key={index} className="flex flex-col">
-              <CardHeader className="flex flex-row items-center gap-4 pb-4">
-                <div className="bg-primary/10 p-3 rounded-full">
-                  <service.icon className="w-6 h-6 text-primary" />
-                </div>
-                <CardTitle className="font-headline text-lg">{service.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground text-sm">{service.description}</p>
-              </CardContent>
-            </Card>
-          ))}
+        <div className="w-full max-w-4xl mx-auto">
+           <Accordion type="single" collapsible className="w-full space-y-4">
+              {services.map((service, index) => {
+                  const Icon = service.icon;
+                  return(
+                      <AccordionItem key={index} value={`item-${index}`} className="border rounded-lg bg-card px-4">
+                          <AccordionTrigger className="text-lg font-medium hover:no-underline">
+                            <div className="flex items-center gap-4">
+                               <div className="bg-primary/10 p-3 rounded-full">
+                                  <Icon className="w-6 h-6 text-primary" />
+                              </div>
+                              {service.title}
+                            </div>
+                          </AccordionTrigger>
+                          <AccordionContent className="pt-2 text-muted-foreground">
+                             <p>{service.description}</p>
+                          </AccordionContent>
+                      </AccordionItem>
+                  )
+              })}
+          </Accordion>
         </div>
       </div>
     </section>
