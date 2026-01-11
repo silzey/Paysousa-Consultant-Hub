@@ -16,7 +16,7 @@ export function SpecializedServices() {
         </div>
         
         <Tabs defaultValue="paralegal" className="w-full max-w-6xl mx-auto">
-          <TabsList className="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
+          <TabsList className="grid w-full grid-cols-1 md:grid-cols-2 lg:grid-cols-5">
             <TabsTrigger value="paralegal">Paralegal</TabsTrigger>
             <TabsTrigger value="marketing">Marketing</TabsTrigger>
             <TabsTrigger value="analysis">Analysis</TabsTrigger>
