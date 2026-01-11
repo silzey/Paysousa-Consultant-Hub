@@ -52,7 +52,7 @@ export function Pricing() {
                                                 </div>
                                                 <div className="text-left">
                                                     {tier.service}
-                                                    <p className="text-sm font-normal text-muted-foreground">{tier.price}</p>
+                                                    <p className="text-sm font-normal text-primary">{tier.price}</p>
                                                 </div>
                                             </div>
                                         </AccordionTrigger>
@@ -74,7 +74,12 @@ export function Pricing() {
                 <Accordion type="single" collapsible className="w-full">
                     <AccordionItem value="item-1" className="border-b-0">
                         <AccordionTrigger className="text-xl font-bold hover:no-underline font-headline">
-                            White Label Packages
+                          <div className="flex items-center gap-4">
+                              <div className="bg-primary/10 p-3 rounded-full">
+                                <DollarSign className="w-6 h-6 text-primary" />
+                              </div>
+                              White Label Packages
+                          </div>
                         </AccordionTrigger>
                         <AccordionContent className="pt-4">
                             <p className="text-muted-foreground mb-6">Expand your service offerings under your own brand with our white-label solutions.</p>
