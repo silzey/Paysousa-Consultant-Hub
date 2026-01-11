@@ -17,8 +17,8 @@ export const blogPosts = [
     `,
     author: 'Paysousa Team',
     date: '2024-07-30',
-    category: 'Location & Build-Out Consulting',
-    categorySlug: 'location-build-out-consulting',
+    category: 'Location & Build-Out',
+    categorySlug: 'location-build-out',
     imageId: 'hero-1',
   },
   {
@@ -80,8 +80,8 @@ export const blogPosts = [
     `,
     author: 'Paysousa Team',
     date: '2024-07-27',
-    category: 'Licensing, Marketing & Branding',
-    categorySlug: 'licensing-marketing-branding',
+    category: 'Licensing & Compliance',
+    categorySlug: 'licensing-compliance',
     imageId: 'testimonial-1',
   },
   {
@@ -122,8 +122,8 @@ export const blogPosts = [
     `,
     author: 'Paysousa Team',
     date: '2024-07-25',
-    category: 'Turnaround & Growth Consulting',
-    categorySlug: 'turnaround-growth-consulting',
+    category: 'Turnaround & Growth',
+    categorySlug: 'turnaround-growth',
     imageId: 'testimonial-3',
   },
    {
@@ -143,8 +143,8 @@ export const blogPosts = [
     `,
     author: 'Paysousa Team',
     date: '2024-07-24',
-    category: 'Financial, Risk Management & Tax',
-    categorySlug: 'financial-risk-management-tax',
+    category: 'Financial & Risk Management',
+    categorySlug: 'financial-risk-management',
     imageId: 'hero-1',
   },
   {
@@ -154,7 +154,7 @@ export const blogPosts = [
     content: `
       <h2>People-Powered Performance</h2>
       <p>A company's success is ultimately determined by its people. Building a high-performance team requires a deliberate approach to organizational structure, talent acquisition, and ongoing development. The goal is to create an environment where every team member is empowered to do their best work.</p>
-      <h3>Components of a Winning Team Strategy:</h3>
+      <h3>Components of a Winning TeamStrategy:</h3>
       <ul>
         <li><strong>Organizational Design:</strong> Structure your teams and reporting lines to promote clarity, collaboration, and accountability.</li>
         <li><strong>Strategic Hiring:</strong> Move beyond resumes to identify candidates with the right skills, mindset, and cultural fit for your organization.</li>
@@ -185,8 +185,8 @@ export const blogPosts = [
     `,
     author: 'Paysousa Team',
     date: '2024-07-22',
-    category: 'Marketing, Advertising & Performance Analytics',
-    categorySlug: 'marketing-advertising-performance-analytics',
+    category: 'Tax and Tax Preparations',
+    categorySlug: 'tax-and-tax-preparations',
     imageId: 'hero-3',
   },
   {

@@ -7,6 +7,8 @@ import { Footer } from '@/components/landing/Footer';
 import { Button } from '@/components/ui/button';
 import { Hero } from '@/components/landing/Hero';
 import { BlogGrid } from '@/components/landing/BlogCarousel';
+import { CategoryScroller } from '@/components/landing/CategoryScroller';
+import { services } from '@/lib/data';
 
 export default function CategoryPage({ params }: { params: { slug: string } }) {
   const { slug } = params;
@@ -18,10 +20,14 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
   
   const categoryName = postsForCategory[0].category;
   
-  const categories = [...new Set(blogPosts.map(post => post.category))].map(category => {
-    const post = blogPosts.find(p => p.category === category);
-    return { name: category, slug: post!.categorySlug };
-  });
+  const categories = [...new Set(blogPosts.map(post => {
+    const service = services.find(s => s.title === post.category);
+    return { 
+      name: post.category, 
+      slug: post.categorySlug,
+      icon: service?.icon
+    };
+  }))];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -37,15 +43,8 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
                 <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                 Explore articles on {categoryName.toLowerCase()}.
                 </p>
-                <div className="flex justify-center flex-wrap gap-2 mt-6">
-                <Button asChild variant="outline">
-                    <Link href="/blog">All Posts</Link>
-                </Button>
-                {categories.map((category) => (
-                    <Button key={category.slug} asChild variant={category.slug === slug ? 'default' : 'outline'}>
-                    <Link href={`/blog/category/${category.slug}`}>{category.name}</Link>
-                    </Button>
-                ))}
+                <div className="mt-8">
+                  <CategoryScroller categories={categories} currentSlug={slug} />
                 </div>
             </div>
             <BlogGrid posts={postsForCategory} />

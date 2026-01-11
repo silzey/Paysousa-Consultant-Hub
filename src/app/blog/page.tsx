@@ -1,19 +1,24 @@
 
-import Link from 'next/link';
 import { blogPosts } from '@/lib/blog-data';
 import { Header } from '@/components/landing/Header';
 import { Footer } from '@/components/landing/Footer';
-import { Button } from '@/components/ui/button';
 import { Hero } from '@/components/landing/Hero';
 import { BlogGrid } from '@/components/landing/BlogCarousel';
+import { CategoryScroller } from '@/components/landing/CategoryScroller';
+import { services } from '@/lib/data';
 
 export default function BlogPage() {
   const postsByDate = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
   
-  const categories = [...new Set(blogPosts.map(post => post.category))].map(category => {
-    const post = blogPosts.find(p => p.category === category);
-    return { name: category, slug: post!.categorySlug };
-  });
+  const categories = [...new Set(blogPosts.map(post => {
+    const service = services.find(s => s.title === post.category);
+    return { 
+      name: post.category, 
+      slug: post.categorySlug,
+      icon: service?.icon
+    };
+  }))];
+
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -29,12 +34,8 @@ export default function BlogPage() {
                 <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                 Explore articles on business strategy, operational excellence, and growth.
                 </p>
-                <div className="flex justify-center flex-wrap gap-2 mt-6">
-                {categories.map((category) => (
-                    <Button key={category.slug} asChild variant="outline">
-                    <Link href={`/blog/category/${category.slug}`}>{category.name}</Link>
-                    </Button>
-                ))}
+                <div className="mt-8">
+                  <CategoryScroller categories={categories} />
                 </div>
             </div>
             <BlogGrid posts={postsByDate} />
