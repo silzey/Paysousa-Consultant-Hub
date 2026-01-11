@@ -31,6 +31,7 @@ const PostCard = ({ post }: { post: BlogPost }) => {
                     year: 'numeric',
                     month: 'short',
                     day: 'numeric',
+                    timeZone: 'UTC',
                 })}
             </div>
             <div className="news-card__details-wrapper">
