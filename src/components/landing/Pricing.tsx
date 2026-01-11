@@ -11,6 +11,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { pricingTiers, whiteLabelServices } from "@/lib/data";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
+import { DollarSign } from "lucide-react";
 
 export function Pricing() {
   return (
@@ -30,7 +31,12 @@ export function Pricing() {
                 <Accordion type="single" collapsible className="w-full">
                     <AccordionItem value="item-1">
                         <AccordionTrigger className="text-xl font-bold hover:no-underline font-headline">
-                          Market Pricing Guide
+                          <div className="flex items-center gap-4">
+                              <div className="bg-primary/10 p-3 rounded-full">
+                                <DollarSign className="w-6 h-6 text-primary" />
+                              </div>
+                              Market Pricing Guide
+                          </div>
                         </AccordionTrigger>
                         <AccordionContent className="pt-4">
                            <p className="text-muted-foreground mb-6">Transparent pricing for our range of expert consulting services.</p>
