@@ -25,6 +25,12 @@ import {
   Presentation,
   DraftingCompass,
   DollarSign,
+  Package,
+  Code,
+  Smartphone,
+  Combine,
+  Ticket,
+  Palette,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -165,6 +171,11 @@ export const services = [
     description:
       'We provide essential advertising, marketing execution, and performance tracking to support visibility, engagement, and measurable growth, along with tax preparation.',
   },
+  {
+    icon: Package,
+    title: 'Bundled Packages',
+    description: 'We provide bundled packages to support your business at every stage.'
+  }
 ];
 
 export const processStages = [
@@ -347,6 +358,39 @@ export const pricingTiers = [
     { service: 'Staffing & Training', price: 'Starts at $4,000' },
     { service: 'Marketing, Advertising & Performance Analytics', price: 'Retainers from $2,500/mo' },
     { service: 'Bundled Packages', price: 'Discounted Rates Available' },
+];
+
+export const whiteLabelServices = [
+  {
+    icon: Megaphone,
+    title: 'Marketing',
+    description: 'A comprehensive suite of marketing services including SEO, content marketing, advertising campaigns, and social media management, all under your brand.'
+  },
+  {
+    icon: Palette,
+    title: 'Front End Web Design',
+    description: 'Stunning, responsive, and user-friendly website designs crafted by our expert team, delivered as a white-label service for your clients.'
+  },
+  {
+    icon: Code,
+    title: 'Backend Web Design',
+    description: 'Robust and scalable backend solutions, including database management, server-side logic, and API development, fully brandable for your agency.'
+  },
+  {
+    icon: Smartphone,
+    title: 'Front and Back App Design',
+    description: 'Complete mobile app design and development for iOS and Android, from UI/UX to backend infrastructure, ready to be deployed under your company’s name.'
+  },
+  {
+    icon: Combine,
+    title: 'Integration',
+    description: 'Seamless integration of third-party services, APIs, and platforms into your clients\' existing systems, handled discreetly by our expert team.'
+  },
+  {
+    icon: Ticket,
+    title: 'Loyalty/Discount Engineering',
+    description: 'Design and implementation of sophisticated loyalty programs, discount systems, and customer retention strategies that you can offer as your own.'
+  }
 ];
 
 export const accessibility = {

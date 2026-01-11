@@ -6,8 +6,10 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
-import { pricingTiers } from "@/lib/data";
+import { Card, CardContent } from "@/components/ui/card";
+import { pricingTiers, whiteLabelServices } from "@/lib/data";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { Badge } from "@/components/ui/badge";
 
 export function Pricing() {
   return (
@@ -21,7 +23,7 @@ export function Pricing() {
             Transparent pricing for our range of expert consulting services.
           </p>
         </div>
-        <Card className="max-w-4xl mx-auto">
+        <Card className="max-w-4xl mx-auto mb-12">
           <CardContent className="p-0">
              <Table>
                 <TableHeader>
@@ -41,6 +43,41 @@ export function Pricing() {
               </Table>
           </CardContent>
         </Card>
+
+        <div className="text-center my-12 pt-8">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
+            White Label Packages
+          </h2>
+          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+            Expand your service offerings under your own brand.
+          </p>
+        </div>
+        <Card className="max-w-4xl mx-auto">
+            <CardContent className="p-6">
+                <Accordion type="single" collapsible className="w-full">
+                    {whiteLabelServices.map((service, index) => {
+                         const Icon = service.icon;
+                         return(
+                            <AccordionItem value={`item-${index}`} key={index}>
+                                <AccordionTrigger className="text-lg font-medium hover:no-underline">
+                                  <div className="flex items-center gap-4">
+                                     <div className="bg-primary/10 p-3 rounded-full">
+                                        <Icon className="w-6 h-6 text-primary" />
+                                    </div>
+                                    {service.title}
+                                  </div>
+                                </AccordionTrigger>
+                                <AccordionContent className="pt-2 text-muted-foreground">
+                                   <p className="mb-4">{service.description}</p>
+                                   <Badge variant="secondary">Discounted Rates Available</Badge>
+                                </AccordionContent>
+                            </AccordionItem>
+                        )
+                    })}
+                </Accordion>
+            </CardContent>
+        </Card>
+
       </div>
     </section>
   );
