@@ -154,6 +154,11 @@ export const services: Service[] = [
     description:
       'We guide licensing strategy and application support while building compliant marketing and branding systems that differentiate your business without regulatory risk.',
   },
+   {
+    icon: 'Gavel',
+    title: 'Compliance & Paralegal Services',
+    description: 'Integrated paralegal services provide a critical layer of support that goes far beyond administrative tasks, from corporate governance to contract management.',
+  },
   {
     icon: 'TrendingUp',
     title: 'Turnaround & Growth',

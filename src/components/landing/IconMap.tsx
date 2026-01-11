@@ -9,6 +9,7 @@ import {
   Landmark,
   Package,
   LineChart,
+  Gavel,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -23,4 +24,5 @@ export const iconMap: { [key: string]: LucideIcon } = {
   Landmark,
   Package,
   LineChart,
+  Gavel,
 };
