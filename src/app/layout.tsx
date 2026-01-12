@@ -3,6 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { Suspense } from 'react';
 import { Loading } from '@/components/ui/loading';
+import { FirebaseProvider } from '@/firebase/provider';
 
 export const metadata: Metadata = {
   title: 'Paysousa Consultant Hub',
@@ -23,7 +24,9 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased">
         <Suspense fallback={<Loading />}>
-          {children}
+          <FirebaseProvider>
+            {children}
+          </FirebaseProvider>
         </Suspense>
         <Toaster />
       </body>
