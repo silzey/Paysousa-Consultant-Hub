@@ -10,6 +10,13 @@ import { CategoryScroller } from '@/components/landing/CategoryScroller';
 import { services } from '@/lib/data';
 import { ArrowLeft } from 'lucide-react';
 
+export function generateStaticParams() {
+  const categories = [...new Set(blogPosts.map((post) => post.categorySlug))];
+  return categories.map((slug) => ({
+    slug,
+  }));
+}
+
 export default function CategoryPage({ params }: { params: { slug: string } }) {
   const { slug } = params;
   const postsForCategory = blogPosts.filter((post) => post.categorySlug === slug);
